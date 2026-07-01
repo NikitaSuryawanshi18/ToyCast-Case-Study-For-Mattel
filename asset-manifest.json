@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ToyCast-Case-Study-For-Mattel/static/css/main.d059605b.css",
+    "main.js": "/ToyCast-Case-Study-For-Mattel/static/js/main.49edd71c.js",
+    "index.html": "/ToyCast-Case-Study-For-Mattel/index.html",
+    "main.d059605b.css.map": "/ToyCast-Case-Study-For-Mattel/static/css/main.d059605b.css.map",
+    "main.49edd71c.js.map": "/ToyCast-Case-Study-For-Mattel/static/js/main.49edd71c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d059605b.css",
+    "static/js/main.49edd71c.js"
+  ]
+}
